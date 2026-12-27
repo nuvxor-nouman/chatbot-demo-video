@@ -1,0 +1,16 @@
+{
+  "lang": "en",
+  "theme": "harbor",
+  "hook": "It's 11:48 PM. A patient has a toothache.",
+  "bot": {"name": "Cedar Dental", "status": "replies day and night"},
+  "messages": [
+    {"from": "user", "voice": {"seconds": 6, "transcript": "Hi, my tooth really hurts. Is anyone free tomorrow?"}, "time": "11:48 PM"},
+    {"from": "bot", "text": "Sorry to hear that. These times are open tomorrow with Dr. Hale:", "buttons": ["9:00 AM", "11:30 AM", "4:15 PM"], "time": "11:48 PM"},
+    {"from": "user", "tap": 0},
+    {"from": "bot", "text": "Got it. What name should I book under?"},
+    {"from": "user", "text": "Maya Ortiz"},
+    {"from": "bot", "card": {"title": "You're booked, Maya", "rows": [["Dentist", "Dr. Hale"], ["When", "Tomorrow, 9:00 AM"], ["Where", "12 Mill Road"]]}},
+    {"from": "bot", "text": "If your face swells or you have a fever, please don't wait. Go to urgent care tonight.", "time": "11:49 PM"}
+  ],
+  "cta": {"line": "Booked before midnight.", "button": "Try the demo", "contact": "yourclinic.example"}
+}

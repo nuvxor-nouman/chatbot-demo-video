@@ -1,0 +1,16 @@
+{
+  "lang": "en",
+  "theme": "citrus",
+  "hook": "“Where is my order?” answered in seconds",
+  "bot": {"name": "Pine & Thread"},
+  "messages": [
+    {"from": "user", "text": "hey where is my order?? #4471"},
+    {"from": "bot", "text": "Found it, Sam. It left our warehouse this morning.", "card": {"title": "Order #4471", "rows": [["Item", "Linen shirt, M"], ["Status", "Out for delivery"], ["Arrives", "Today by 6 PM"]]}},
+    {"from": "user", "text": "I won't be home 😬"},
+    {"from": "bot", "text": "No problem. What should the driver do?", "buttons": ["Leave with a neighbour", "Deliver tomorrow"]},
+    {"from": "user", "tap": 1},
+    {"system": "Delivery moved to tomorrow"},
+    {"from": "bot", "text": "Done. You'll get a message an hour before it arrives."}
+  ],
+  "cta": {"line": "No ticket. No waiting.", "button": "See it on your store", "contact": "yourstore.example"}
+}
