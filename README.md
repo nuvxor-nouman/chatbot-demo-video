@@ -17,7 +17,7 @@ You built a bot. Now a client asks what it looks like, and a screen recording of
 ## Use it with Claude
 
 ```bash
-git clone https://github.com/Adamcharwa/chatbot-demo-video ~/.claude/skills/chatbot-demo-video
+git clone https://github.com/nuvxor-nouman/chatbot-demo-video ~/.claude/skills/chatbot-demo-video
 pip install playwright && playwright install chromium
 ```
 
