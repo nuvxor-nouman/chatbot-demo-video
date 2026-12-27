@@ -3,9 +3,9 @@
 **Write the chat. Get the video.** A Claude skill (and a plain Python script) that turns a chatbot conversation into a vertical demo reel.
 
 <p>
-  <img src="docs/clinic-en.gif" width="240" alt="A dental clinic bot answers a voice note at 11:48 PM and books a visit">
-  <img src="docs/real-estate-ar.gif" width="240" alt="An Arabic real estate bot books a property viewing, laid out right to left">
-  <img src="docs/shop-en.gif" width="240" alt="A shop bot finds an order and moves the delivery to tomorrow">
+  <img src="docs/clinic-en.gif" width="32%" alt="A dental clinic bot answers a voice note at 11:48 PM and books a visit">
+  <img src="docs/real-estate-ar.gif" width="32%" alt="An Arabic real estate bot books a property viewing, laid out right to left">
+  <img src="docs/shop-en.gif" width="32%" alt="A shop bot finds an order and moves the delivery to tomorrow">
 </p>
 
 You built a bot. Now a client asks what it looks like, and a screen recording of your phone doesn't sell it. This makes the video from a short JSON file: typing, voice notes, buttons, booking cards, message sounds and a closing screen. 1080×1920 MP4, ready for Reels, TikTok, Shorts or a WhatsApp message to a client.
